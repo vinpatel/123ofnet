@@ -4775,6 +4775,11 @@
           "title": "Hypar",
           "url": "https://hypar.io",
           "note": "AI building design and space planning"
+        },
+        {
+          "title": "ResizeImage.dev",
+          "url": "https://resizeimage.dev/",
+          "note": "Resize, compress and convert images in the browser with no upload"
         }
       ]
     },
@@ -6093,6 +6098,11 @@
           "title": "Reallusion iClone",
           "url": "https://www.reallusion.com/iclone/",
           "note": "3D character animation with AI lip sync and motion"
+        },
+        {
+          "title": "Screentell",
+          "url": "https://screentell.com/",
+          "note": "Browser-based screen recorder and video editor for product demos and tutorials"
         }
       ]
     },
